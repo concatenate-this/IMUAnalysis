@@ -6,7 +6,7 @@ clear; clc; close all
 %[text] ## Configuration 
 %[text] This is the only part you edit to run multiple files holding IMU data, specifically **accelerometer and gyroscope.**
 %%\ Configuration
-dataFolder = '/home/shreya/Desktop/Vinidra- avionics';
+dataFolder = 'data';
 dataFile   = 'blackbird.csv';
 dataPath   = fullfile(dataFolder, dataFile);
 outFolder  = dataFolder;
